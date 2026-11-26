@@ -1,0 +1,65 @@
+{
+  "names": {
+    "name": "Grand Theft Auto VI",
+    "file_name": "GTA6",
+    "id": "gta6"
+  },
+  "launcher_exe": "Launcher.exe",
+  "runner_exe": "{file_name}.Runtime.exe",
+  "game_dir": "..\\{file_name}.Xbox.v1.0.2.1",
+  "game_master": "game_scarlett_master.exe",
+  "zip_name": "{file_name}_2026.zip",
+  "version": "1.0.2026.0",
+  "ffmpeg": "C:/Users/skize/AppData/Local/Programs/Python/Python313/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe",
+  "audio_kbps": 256,
+  "sections": {
+    "launcher": {
+      "file": "common/data/gameconfig.meta",
+      "values": {
+        "author": "Rockstar Games",
+        "game": "{name}",
+        "subtitle": "WELCOME TO LEONIDA",
+        "save_folder": "{file_name}"
+      }
+    },
+    "game": {
+      "file": "update/x64/data/levels.dat",
+      "values": {
+        "window_title": "Grand Theft Auto VI",
+        "width": "1280",
+        "height": "720",
+        "console_header": "{name}",
+        "log_prefix": "{id}"
+      }
+    },
+    "timing": {
+      "file": "x64/audio/audioconfig.rel",
+      "values": {
+        "splash_seconds": "5",
+        "slideshow_seconds": "10",
+        "fade_seconds": "1.8",
+        "install_seconds": "45",
+        "loading_seconds": "30",
+        "music_volume": "0.12",
+        "video_volume": "0.3"
+      }
+    },
+    "texts": {
+      "file": "x64/text/american_rel.gxt2",
+      "values": {
+        "install": "INSTALL",
+        "play": "PLAY",
+        "installing": "INSTALLING",
+        "ready": "READY TO PLAY",
+        "waiting": "READY TO INSTALL",
+        "settings": "SETTINGS"
+      }
+    }
+  },
+  "assets": {
+    "splash": "x64/textures/{id}_splash.ytd",
+    "title_logo": "x64/textures/title.ytd",
+    "music": "x64/audio/sfx/radio_{id}.rpf",
+    "slide": "x64/textures/{id}_loadingscreen_{0:02}.ytd"
+  }
+}

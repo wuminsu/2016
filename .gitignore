@@ -1,0 +1,32 @@
+# Launcher build output
+/dist/
+/cache/
+
+# Runtime (Rust) build output
+runtime/**/target/
+**/*.rs.bk
+
+# Local backups
+/Project2016_backup_*/
+
+# User dumps (never commit game data)
+*.Xbox.*/
+game_scarlett_master.exe
+
+# Python
+__pycache__/
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.vs/
+
+# Misc
+*.pyc
+.env
+*.log
+.idea/
+.vscode/
+
+# Over GitHub 100MB limit
+assets/audio/theme.wav

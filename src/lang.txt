@@ -1,0 +1,55 @@
+English|Français|Español|Deutsch|Italiano|Português|Polski|中文|한국어|日本語
+INSTALL|INSTALLER|INSTALAR|INSTALLIEREN|INSTALLA|INSTALAR|ZAINSTALUJ|安装|설치|インストール
+PLAY|JOUER|JUGAR|SPIELEN|GIOCA|JOGAR|GRAJ|开始游戏|플레이|プレイ
+INSTALLING|INSTALLATION|INSTALANDO|INSTALLATION|INSTALLAZIONE|INSTALANDO|INSTALOWANIE|正在安装|설치 중|インストール中
+READY TO PLAY|PRÊT À JOUER|LISTO PARA JUGAR|SPIELBEREIT|PRONTO PER GIOCARE|PRONTO PARA JOGAR|GOTOWE DO GRY|准备就绪|플레이 준비 완료|プレイ準備完了
+SETTINGS|PARAMÈTRES|AJUSTES|EINSTELLUNGEN|IMPOSTAZIONI|DEFINIÇÕES|USTAWIENIA|设置|설정|設定
+created by crim|créé par crim|creado por crim|erstellt von crim|creato da crim|criado por crim|stworzone przez crim|由 crim 制作|제작: crim|制作：crim
+Launcher settings|Paramètres du lanceur|Ajustes del lanzador|Launcher-Einstellungen|Impostazioni del launcher|Definições do launcher|Ustawienia launchera|启动器设置|런처 설정|ランチャー設定
+General|Général|General|Allgemein|Generale|Geral|Ogólne|常规|일반|一般
+Audio|Audio|Audio|Audio|Audio|Áudio|Dźwięk|音频|오디오|オーディオ
+Display|Affichage|Pantalla|Anzeige|Schermo|Ecrã|Obraz|显示|화면|画面
+Installation|Installation|Instalación|Installation|Installazione|Instalação|Instalacja|安装|설치|インストール
+About|À propos|Acerca de|Info|Informazioni|Sobre|Informacje|关于|정보|情報
+Language|Langue|Idioma|Sprache|Lingua|Idioma|Język|语言|언어|言語
+Click to change the launcher language.|Clique pour changer la langue du lanceur.|Haz clic para cambiar el idioma.|Klicken, um die Sprache zu ändern.|Fai clic per cambiare lingua.|Clica para mudar o idioma.|Kliknij, aby zmienić język.|点击更改语言。|클릭하여 언어를 변경합니다.|クリックして言語を変更します。
+Minimize instead of closing|Réduire au lieu de fermer|Minimizar en vez de cerrar|Minimieren statt schließen|Riduci invece di chiudere|Minimizar em vez de fechar|Minimalizuj zamiast zamykać|关闭时最小化|닫는 대신 최소화|閉じる代わりに最小化
+Reduce the launcher to the taskbar when the close button is used.|Réduit le lanceur dans la barre des tâches quand tu le fermes.|Reduce el lanzador a la barra de tareas al cerrarlo.|Legt den Launcher beim Schließen in der Taskleiste ab.|Riduce il launcher nella barra delle applicazioni.|Reduz o launcher para a barra de tarefas.|Przy zamykaniu zmniejsza launcher do paska zadań.|点击关闭时将启动器缩小到任务栏。|닫기 버튼을 누르면 작업 표시줄로 최소화합니다.|閉じるボタンでタスクバーに最小化します。
+Keep launcher open|Garder le lanceur ouvert|Mantener abierto el lanzador|Launcher geöffnet lassen|Mantieni aperto il launcher|Manter o launcher aberto|Pozostaw launcher otwarty|保持启动器打开|런처 열어 두기|ランチャーを開いたままにする
+Leave the launcher minimized after the game starts.|Laisse le lanceur réduit après le démarrage du jeu.|Deja el lanzador minimizado al iniciar el juego.|Lässt den Launcher nach dem Spielstart minimiert.|Lascia il launcher ridotto dopo l'avvio del gioco.|Deixa o launcher minimizado após iniciar o jogo.|Pozostawia launcher zminimalizowany po starcie gry.|游戏启动后保持启动器最小化。|게임 시작 후 런처를 최소화 상태로 둡니다.|ゲーム開始後もランチャーを最小化しておきます。
+Skip opening screen|Passer l'écran d'ouverture|Omitir pantalla inicial|Startbildschirm überspringen|Salta schermata iniziale|Saltar ecrã inicial|Pomiń ekran startowy|跳过开场画面|시작 화면 건너뛰기|起動画面をスキップ
+Go directly to the home page at startup.|Va directement à l'accueil au démarrage.|Va directamente al inicio.|Öffnet direkt die Startseite.|Va direttamente alla pagina iniziale.|Vai diretamente para a página inicial.|Od razu otwiera stronę główną.|启动时直接进入主页。|시작 시 바로 홈으로 이동합니다.|起動時に直接ホームへ移動します。
+Background slideshow|Diaporama d'arrière-plan|Presentación de fondo|Hintergrund-Diashow|Presentazione di sfondo|Apresentação de fundo|Pokaz slajdów w tle|背景轮播|배경 슬라이드쇼|背景スライドショー
+Change the home page artwork automatically.|Change automatiquement l'image de l'accueil.|Cambia la imagen de inicio automáticamente.|Wechselt das Startseitenbild automatisch.|Cambia automaticamente l'immagine iniziale.|Muda a imagem inicial automaticamente.|Automatycznie zmienia grafikę strony głównej.|自动更换主页图片。|홈 화면 이미지를 자동으로 변경합니다.|ホームの画像を自動で切り替えます。
+Slow zoom|Zoom lent|Zoom lento|Langsamer Zoom|Zoom lento|Zoom lento|Powolne przybliżenie|缓慢缩放|느린 확대|スローズーム
+Animate the artwork while it is displayed.|Anime l'image pendant son affichage.|Anima la imagen mientras se muestra.|Animiert das angezeigte Bild.|Anima l'immagine visualizzata.|Anima a imagem apresentada.|Animuje wyświetlaną grafikę.|显示图片时播放动画。|표시되는 이미지에 애니메이션을 적용합니다.|表示中の画像を動かします。
+Click sounds|Sons de clic|Sonidos de clic|Klickgeräusche|Suoni dei clic|Sons de clique|Dźwięki kliknięć|点击音效|클릭 소리|クリック音
+Play a sound when a button is pressed.|Joue un son quand un bouton est pressé.|Reproduce un sonido al pulsar un botón.|Spielt beim Klicken einen Ton ab.|Riproduce un suono quando premi un pulsante.|Reproduz um som ao premir um botão.|Odtwarza dźwięk po naciśnięciu przycisku.|按下按钮时播放声音。|버튼을 누르면 소리를 재생합니다.|ボタンを押すと音を鳴らします。
+Music volume|Volume de la musique|Volumen de la música|Musiklautstärke|Volume della musica|Volume da música|Głośność muzyki|音乐音量|음악 볼륨|音楽の音量
+Launcher soundtrack level.|Niveau de la musique du lanceur.|Nivel de música del lanzador.|Lautstärke der Launcher-Musik.|Livello della musica del launcher.|Nível da música do launcher.|Poziom muzyki launchera.|启动器音乐音量。|런처 음악 크기입니다.|ランチャー音楽の音量です。
+Game volume|Volume du jeu|Volumen del juego|Spiellautstärke|Volume del gioco|Volume do jogo|Głośność gry|游戏音量|게임 볼륨|ゲームの音量
+Sound level used after pressing Play.|Niveau sonore utilisé après avoir cliqué sur Jouer.|Nivel de sonido después de pulsar Jugar.|Lautstärke nach dem Klick auf Spielen.|Livello audio dopo aver premuto Gioca.|Nível de som após premir Jogar.|Poziom dźwięku po kliknięciu Graj.|点击开始游戏后的音量。|플레이를 누른 후의 소리 크기입니다.|プレイ後の音量です。
+Mute music|Couper la musique|Silenciar música|Musik stummschalten|Disattiva musica|Silenciar música|Wycisz muzykę|静音音乐|음악 음소거|音楽をミュート
+Silence the launcher soundtrack.|Coupe la musique du lanceur.|Silencia la música del lanzador.|Schaltet die Launcher-Musik stumm.|Silenzia la musica del launcher.|Silencia a música do launcher.|Wycisza muzykę launchera.|关闭启动器音乐。|런처 음악을 끕니다.|ランチャーの音楽を消します。
+TOGGLE|BASCULER|ALTERNAR|UMSCHALTEN|ATTIVA/DISATTIVA|ALTERNAR|PRZEŁĄCZ|切换|전환|切り替え
+Default|Par défaut|Predeterminado|Standard|Predefinito|Predefinição|Domyślny|默认|기본값|既定
+Window size|Taille de la fenêtre|Tamaño de ventana|Fenstergröße|Dimensione finestra|Tamanho da janela|Rozmiar okna|窗口大小|창 크기|ウィンドウサイズ
+Click to change. Reduced automatically to fit the screen.|Clique pour changer. Réduite automatiquement si elle dépasse l'écran.|Haz clic para cambiar. Se adapta a la pantalla.|Zum Ändern klicken. Wird an den Bildschirm angepasst.|Fai clic per cambiare. Si adatta allo schermo.|Clica para mudar. Adapta-se ao ecrã.|Kliknij, aby zmienić. Dopasowuje się do ekranu.|点击更改，自动适应屏幕。|클릭하여 변경합니다. 화면에 맞게 조정됩니다.|クリックで変更。画面に合わせて調整されます。
+Always on top|Toujours au premier plan|Siempre visible|Immer im Vordergrund|Sempre in primo piano|Sempre visível|Zawsze na wierzchu|窗口置顶|항상 위에 표시|常に手前に表示
+Keep the game window above other windows.|Garde la fenêtre du jeu au-dessus des autres.|Mantiene el juego sobre las demás ventanas.|Hält das Spielfenster über anderen Fenstern.|Tiene il gioco sopra le altre finestre.|Mantém o jogo acima das outras janelas.|Utrzymuje okno gry nad innymi.|使游戏窗口保持在最前。|게임 창을 다른 창 위에 유지합니다.|ゲーム画面を他のウィンドウより手前に保ちます。
+Game folder|Dossier du jeu|Carpeta del juego|Spielordner|Cartella del gioco|Pasta do jogo|Folder gry|游戏文件夹|게임 폴더|ゲームフォルダー
+OPEN|OUVRIR|ABRIR|ÖFFNEN|APRI|ABRIR|OTWÓRZ|打开|열기|開く
+Uninstall|Désinstaller|Desinstalar|Deinstallieren|Disinstalla|Desinstalar|Odinstaluj|卸载|제거|アンインストール
+UNINSTALL|DÉSINSTALLER|DESINSTALAR|DEINSTALLIEREN|DISINSTALLA|DESINSTALAR|ODINSTALUJ|卸载|제거|アンインストール
+Return the game to its uninstalled state.|Remet le jeu à l'état non installé.|Devuelve el juego al estado no instalado.|Setzt das Spiel auf nicht installiert zurück.|Riporta il gioco allo stato non installato.|Repõe o jogo como não instalado.|Przywraca grę do stanu niezainstalowanego.|将游戏恢复为未安装状态。|게임을 미설치 상태로 되돌립니다.|ゲームを未インストール状態に戻します。
+Legal|Mentions légales|Aviso legal|Rechtliches|Note legali|Legal|Informacje prawne|法律声明|법적 고지|法的情報
+SHADERS|SHADERS|SHADERS|SHADER|SHADER|SHADERS|SHADERY|着色器|셰이더|シェーダー
+MODELS|MODÈLES|MODELOS|MODELLE|MODELLI|MODELOS|MODELE|模型|모델|モデル
+TEXTURES|TEXTURES|TEXTURAS|TEXTUREN|TEXTURE|TEXTURAS|TEKSTURY|纹理|텍스처|テクスチャ
+SCENARIOS|SCÉNARIOS|ESCENARIOS|SZENARIEN|SCENARI|CENÁRIOS|SCENARIUSZE|场景|시나리오|シナリオ
+ANIMATIONS|ANIMATIONS|ANIMACIONES|ANIMATIONEN|ANIMAZIONI|ANIMAÇÕES|ANIMACJE|动画|애니메이션|アニメーション
+WORLD|MONDE|MUNDO|WELT|MONDO|MUNDO|ŚWIAT|世界|월드|ワールド
+READY TO INSTALL|PRÊT À INSTALLER|LISTO PARA INSTALAR|BEREIT ZUR INSTALLATION|PRONTO PER INSTALLARE|PRONTO PARA INSTALAR|GOTOWE DO INSTALACJI|准备安装|설치 준비 완료|インストール準備完了
+Independent project. Not affiliated with any game publisher.|Projet indépendant. Aucun lien avec un éditeur de jeux.|Proyecto independiente. Sin relación con ninguna editora.|Unabhängiges Projekt. Keine Verbindung zu einem Spielepublisher.|Progetto indipendente. Nessun legame con editori di giochi.|Projeto independente. Sem ligação a qualquer editora.|Niezależny projekt. Brak powiązań z wydawcami gier.|独立项目，与任何游戏发行商无关。|독립 프로젝트이며 게임 퍼블리셔와 관련이 없습니다.|独立したプロジェクトです。ゲーム会社とは関係ありません。
+Log console|Console de logs|Consola de registros|Log-Konsole|Console dei log|Consola de registos|Konsola logów|日志控制台|로그 콘솔|ログコンソール
+Show live performance logs with the game.|Affiche les mesures en direct avec le jeu.|Muestra mediciones en vivo con el juego.|Zeigt Live-Messwerte zum Spiel.|Mostra misure in tempo reale.|Mostra medições em tempo real.|Pokazuje pomiary na żywo.|显示实时性能日志。|실시간 성능 로그를 표시합니다.|リアルタイムの計測ログを表示します。
