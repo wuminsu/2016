@@ -59,6 +59,8 @@
   "assets": {
     "splash": "x64/textures/{id}_splash.ytd",
     "title_logo": "x64/textures/title.ytd",
+    "wave": "x64/textures/wave.ytd",
+    "surfer": "x64/textures/surfer.ytd",
     "music": "x64/audio/sfx/radio_{id}.rpf",
     "slide": "x64/textures/{id}_loadingscreen_{0:02}.ytd"
   }

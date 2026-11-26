@@ -359,11 +359,20 @@ def main():
 
         progress("Checking source files")
 
+        theme = assets / "audio/theme.wav"
+        if not theme.exists():
+            parts = sorted(theme.parent.glob("theme.wav.0*"))
+            if parts:
+                with theme.open("wb") as whole:
+                    for part in parts:
+                        whole.write(part.read_bytes())
+
         required = [
 
             ROOT / "src/UI/launcher.xaml", ROOT / "src/lang.txt",
 
             assets / "branding/logo-game.png", assets / "branding/icon-launcher.png", assets / "branding/splash.png",
+            assets / "branding/wave.png", assets / "branding/surfer.png",
 
             assets / "audio/theme.wav",
 
@@ -419,6 +428,8 @@ def main():
 
     sources = {"title_logo": assets / "branding/logo-game.png",
                "splash": assets / "branding/splash.png",
+               "wave": assets / "branding/wave.png",
+               "surfer": assets / "branding/surfer.png",
                "music": music}
 
     for key, src in sources.items():
